@@ -1,0 +1,8 @@
+{
+  "bundle": "t002_vacode_december_clean",
+  "source_file": "Race-and-Ethnicity-VAcode/VAcode_December",
+  "source_blob_sha": "5e63cd82931519b03daab5e625a516a4f4111922",
+  "source_commit": "9e31faaddecf6db1e31845064092ea622cd0582b",
+  "tier": "real_data",
+  "notes": "December variant of the wide-to-long race/ethnicity converter. Adds the month-specific cleaning pass mapping the '-' missing-count placeholder to blank before INPUT()-converting Pacific/NonHispanic/Unspec character columns to numeric; remaining counts are implicitly converted in the proportion math. The original two PROC IMPORT steps loaded local XLSX workbooks; a small sample of the same column shape is supplied inline via DATALINES with '-' sentinels seeded in the three cleaned columns so the cleaning produces missing values. Sample scaled to 3 days, one county per Health_District. The original glued run;proc transpose boundary was split onto two lines."
+}

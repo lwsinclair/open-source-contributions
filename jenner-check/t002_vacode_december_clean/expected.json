@@ -1,0 +1,18 @@
+{
+  "_captured_at": "2026-06-12T23:00:25.520738+00:00",
+  "_captured_run_id": "r_019ebe105f3b7000887dde18cd7d0a70",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "Wrote long_Aug (9 rows, 13 columns).",
+    "PROC PRINT completed: 9 observations printed, 11 variables"
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}

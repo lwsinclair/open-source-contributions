@@ -1,0 +1,129 @@
+
+PROC CONTENTS
+-------------------------------------------------------------------------------
+
+Data Set Name: wider
+Observations:  3
+Variables:     35
+
+Variables (in alphabetical order):
+
+  #  Variable             Type    Len  Format  Label
+---  -------------------  ----  -----  ------  -------------------
+  1  Asian_Count          Char      8          Asian_Count
+  2  Asian_Count_1        Char      8          Asian_Count_1
+  3  Asian_Count_2        Char      8          Asian_Count_2
+  4  Black_Count          Char      8          Black_Count
+  5  Black_Count_1        Char      8          Black_Count_1
+  6  Black_Count_2        Char      8          Black_Count_2
+  7  County_Name          Char     20          County_Name
+  8  Health_District      Char     20          Health_District
+  9  Hispanic_Count       Char      8          Hispanic_Count
+ 10  Hispanic_Count_1     Char      8          Hispanic_Count_1
+ 11  Hispanic_Count_2     Char      8          Hispanic_Count_2
+ 12  Native_Count         Char      8          Native_Count
+ 13  Native_Count_1       Char      8          Native_Count_1
+ 14  Native_Count_2       Char      8          Native_Count_2
+ 15  NonHispanic_Count    Char      8          NonHispanic_Count
+ 16  NonHispanic_Count_1  Char      8          NonHispanic_Count_1
+ 17  NonHispanic_Count_2  Char      8          NonHispanic_Count_2
+ 18  Other_Count          Char      8          Other_Count
+ 19  Other_Count_1        Char      8          Other_Count_1
+ 20  Other_Count_2        Char      8          Other_Count_2
+ 21  Pacific_Count        Char      8          Pacific_Count
+ 22  Pacific_Count_1      Char      8          Pacific_Count_1
+ 23  Pacific_Count_2      Char      8          Pacific_Count_2
+ 24  TwoPlus_Count        Char      8          TwoPlus_Count
+ 25  TwoPlus_Count_1      Char      8          TwoPlus_Count_1
+ 26  TwoPlus_Count_2      Char      8          TwoPlus_Count_2
+ 27  Unk_Count            Char      8          Unk_Count
+ 28  Unk_Count_1          Char      8          Unk_Count_1
+ 29  Unk_Count_2          Char      8          Unk_Count_2
+ 30  Unspec_Count         Char      8          Unspec_Count
+ 31  Unspec_Count_1       Char      8          Unspec_Count_1
+ 32  Unspec_Count_2       Char      8          Unspec_Count_2
+ 33  White_Count          Char      8          White_Count
+ 34  White_Count_1        Char      8          White_Count_1
+ 35  White_Count_2        Char      8          White_Count_2
+
+-------------------------------------------------------------------------------
+
+
+PROC CONTENTS
+-------------------------------------------------------------------------------
+
+Data Set Name: long_aug
+Observations:  9
+Variables:     13
+
+Variables (in alphabetical order):
+
+  #  Variable           Type    Len  Format  Label
+---  -----------------  ----  -----  ------  -----------------
+  1  Asian_Count        Char    200          Asian_Count
+  2  Black_Count        Char    200          Black_Count
+  3  County_Name        Char    200          County_Name
+  4  Day                 Num      8          Day
+  5  Hispanic_Count     Char    200          Hispanic_Count
+  6  Native_Count       Char    200          Native_Count
+  7  NonHispanic_Count  Char    200          NonHispanic_Count
+  8  Other_Count        Char    200          Other_Count
+  9  Pacific_Count      Char    200          Pacific_Count
+ 10  TwoPlus_Count      Char    200          TwoPlus_Count
+ 11  Unk_Count          Char    200          Unk_Count
+ 12  Unspec_Count       Char    200          Unspec_Count
+ 13  White_Count        Char    200          White_Count
+
+-------------------------------------------------------------------------------
+
+
+PROC CONTENTS
+-------------------------------------------------------------------------------
+
+Data Set Name: long_aug1
+Observations:  9
+Variables:     23
+
+Variables (in alphabetical order):
+
+  #  Variable           Type    Len  Format  Label
+---  -----------------  ----  -----  ------  -----------------
+  1  Asian_Count        Char    200          Asian_Count
+  2  Asian_Count        Char    200          Asian_Count
+  3  Black_Count        Char    200          Black_Count
+  4  Black_Count        Char    200          Black_Count
+  5  County_Name        Char    200          County_Name
+  6  Day                 Num      8          Day
+  7  Hispanic_Count     Char    200          Hispanic_Count
+  8  Hispanic_Count     Char    200          Hispanic_Count
+  9  Native_Count       Char    200          Native_Count
+ 10  Native_Count       Char    200          Native_Count
+ 11  NonHispanic_Count  Char    200          NonHispanic_Count
+ 12  NonHispanic_Count  Char    200          NonHispanic_Count
+ 13  Other_Count        Char    200          Other_Count
+ 14  Other_Count        Char    200          Other_Count
+ 15  Pacific_Count      Char    200          Pacific_Count
+ 16  Pacific_Count      Char    200          Pacific_Count
+ 17  TwoPlus_Count      Char    200          TwoPlus_Count
+ 18  TwoPlus_Count      Char    200          TwoPlus_Count
+ 19  Unk_Count          Char    200          Unk_Count
+ 20  Unk_Count          Char    200          Unk_Count
+ 21  Unspec_Count        Num      8          Unspec_Count
+ 22  White_Count        Char    200          White_Count
+ 23  White_Count        Char    200          White_Count
+
+-------------------------------------------------------------------------------
+
+
+  Obs  COUNTY_NAME  DAY  WHITE  BLACK  ASIAN  NATIVE  PACIFIC  OTHER  TWOPLUS  HISPANIC  NONHISPANIC
+-----  -----------  ---  -----  -----  -----  ------  -------  -----  -------  --------  -----------
+    1  Fairfax        1    120     17      2       0        0      0        0         5          191
+    2  Fairfax        2    126     18      2       0        0      0        0         5          199
+    3  Fairfax        3    133     18      2       0        0      0        0         5          208
+    4  Norfolk        1     40     60      1       0        0      1        1         4          156
+    5  Norfolk        2     42     63      1       0        0      1        1         4          164
+    6  Norfolk        3     44     66      1       0        0      1        1         4          172
+    7  Richmond       1     54     38      1       0        0      0        0         3          140
+    8  Richmond       2     59     39      1       0        0      0        0         3          147
+    9  Richmond       3     64     41      1       0        0      0        0         3          154
+

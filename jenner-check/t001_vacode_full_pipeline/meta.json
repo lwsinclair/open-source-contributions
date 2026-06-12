@@ -1,0 +1,8 @@
+{
+  "bundle": "t001_vacode_full_pipeline",
+  "source_file": "Race-and-Ethnicity-VAcode/VAcode_July.sas",
+  "source_blob_sha": "e7e77fd04ed516147c23438e3904d890abd7cc17",
+  "source_commit": "9e31faaddecf6db1e31845064092ea622cd0582b",
+  "tier": "real_data",
+  "notes": "Full wide-to-long race/ethnicity converter from VAcode_July.sas. The original two PROC IMPORT steps loaded local XLSX workbooks; a small sample of the same column shape (counts character, props numeric) is supplied inline via DATALINES so the bundle is self-contained. Transpose/merge/INPUT-conversion/proportion-math logic carried over unchanged. Sample scaled to 3 days; one county per Health_District for a clean one-to-one merge. The original glued run;proc transpose boundary was split onto two lines."
+}
